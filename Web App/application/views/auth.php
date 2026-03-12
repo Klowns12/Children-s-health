@@ -63,12 +63,12 @@
 
 <!--div class="container">
   <div class="info">
-    <h3>Baby Health Care</h3>
+    <h3>สุขภาพหนูน้อย</h3>
   </div>
 </div-->
 <div class="form" >
   <div class="info form-header">
-    Baby Health Care
+    สุขภาพหนูน้อย
   </div>
   <div >
     <img height="150" style="padding:20px 20px" src="<?php echo base_url('assets/images/baby2.svg') ?>"/>

@@ -33,7 +33,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textAppearance="?android:attr/textAppearanceLarge"
-                android:text="My Baby Health Care"
+                android:text="My สุขภาพหนูน้อย"
                 android:id="@+id/textView9"
                 android:layout_below="@+id/imageView5"
                 android:layout_centerHorizontal="true"

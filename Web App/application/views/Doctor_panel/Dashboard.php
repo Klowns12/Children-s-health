@@ -5,14 +5,14 @@
         <div class="row mt">
           <!--Patients-->
             <div class="col-md-2 col-md-offset-1 mb">
-              <!-- WHITE PANEL - Desk Cleaness -->
-              <div class="white-panel pn">
-                <div class="white-header">
+              <!-- MODERN PANEL - Patients -->
+              <div class="modern-panel">
+                <div class="modern-header">
                   <h5>Number Of Patients</h5>
                 </div>
-                <div class="row row-rating">
+                <div class="row modern-row-rating">
                   <div class="col-md-10 col-centered">
-                    <i class="fa fa-users fa-2x"></i>
+                    <i class="fa fa-users"></i>
                   </div>
                   <div class="col-md-6 col-centered">
                     <p><strong><?php if(isset($children_count)) {echo $children_count;} else{ echo "0";} ?></strong></p>
@@ -22,14 +22,14 @@
             </div>
           <!--Clinic-->
 						<div class="col-md-3 mb">
-							<!-- WHITE PANEL - Desk Cleaness -->
-							<div class="white-panel pn">
-								<div class="white-header">
+							<!-- MODERN PANEL - Clinic Cleaness -->
+							<div class="modern-panel">
+								<div class="modern-header">
 									<h5>Clinic Cleaness</h5>
 								</div>
-								<div class="row row-rating">
+								<div class="row modern-row-rating">
                   <div class="col-md-10 col-centered">
-                  <?php $count_s=0; $stars = floor($doctor_review[0]->office_cleanliness); for($i=0;$i<$stars;$i++):$count_s++;?>
+                  <?php $count_s=0; $stars = floor((float)($doctor_review[0]->office_cleanliness ?? 0)); for($i=0;$i<$stars;$i++):$count_s++;?>
                     <i class="fa fa-star fa-2x"></i>
                     <?php endfor; ?>
                     <?php if($doctor_review[0]->office_cleanliness -  $stars >= 0.5):$count_s++; ?>
@@ -41,39 +41,39 @@
                   </div>
 
 									<div class="col-md-6 col-centered">
-										<p><strong><?php if(isset($doctor_review)) {echo round($doctor_review[0]->office_cleanliness,2);} else{ echo "0";} ?></strong></p>
+										<p><strong><?php if(isset($doctor_review)) {echo round((float)($doctor_review[0]->office_cleanliness ?? 0),2);} else{ echo "0";} ?></strong></p>
 									</div>
 								</div>
 							</div>
 						</div>
           <!--Time-->
             <div class="col-md-2 mb">
-              <!-- WHITE PANEL - Clarity Explanation -->
-              <div class="white-panel pn">
-                <div class="white-header">
+              <!-- MODERN PANEL - AVG Waiting Time -->
+              <div class="modern-panel">
+                <div class="modern-header">
                   <h5>AVG Waiting Time</h5>
                 </div>
-                <div class="row row-rating">
+                <div class="row modern-row-rating">
                   <div class="col-md-10 col-centered">
-                    <i class="fa fa-clock-o fa-2x"></i>
+                    <i class="fa fa-clock-o"></i>
 
                   </div>
                   <div class="col-md-6 col-centered">
-                    <p><strong><?php if(isset($doctor_review)) {echo round($doctor_review[0]->waiting_time)." Min";} else{ echo "0";} ?></strong></p>
+                    <p><strong><?php if(isset($doctor_review)) {echo round((float)($doctor_review[0]->waiting_time ?? 0))." Min";} else{ echo "0";} ?></strong></p>
                   </div>
                 </div>
               </div>
             </div>
           <!--Explanation-->
             <div class="col-md-3 mb">
-              <!-- WHITE PANEL - Clarity Explanation -->
-              <div class="white-panel pn">
-                <div class="white-header">
+              <!-- MODERN PANEL - Clarity Explanation -->
+              <div class="modern-panel">
+                <div class="modern-header">
                   <h5>Clarity Explanation</h5>
                 </div>
-                <div class="row row-rating">
+                <div class="row modern-row-rating">
                   <div class="col-md-10 col-centered">
-                  <?php $count_s=0; $stars = floor($doctor_review[0]->explination_clarity); for($i=0;$i<$stars;$i++):$count_s++;?>
+                  <?php $count_s=0; $stars = floor((float)($doctor_review[0]->explination_clarity ?? 0)); for($i=0;$i<$stars;$i++):$count_s++;?>
                     <i class="fa fa-star fa-2x"></i>
                     <?php endfor; ?>
                     <?php if($doctor_review[0]->explination_clarity -  $stars >= 0.5):$count_s++; ?>
@@ -84,7 +84,7 @@
                   <?php endwhile; ?>
                   </div>
                   <div class="col-md-6 col-centered">
-                    <p><strong><?php if(isset($doctor_review)) {echo round($doctor_review[0]->explination_clarity,1);} else{ echo "0";} ?></strong></p>
+                    <p><strong><?php if(isset($doctor_review)) {echo round((float)($doctor_review[0]->explination_clarity ?? 0),1);} else{ echo "0";} ?></strong></p>
                   </div>
                 </div>
               </div>
@@ -93,16 +93,16 @@
             <div class="col-md-8 col-md-offset-3 ">
               <div class="row ">
                 <div class="col-md-4 col-sm-2 box0">
-                  <div class="box1">
+                  <div class="modern-box1">
                     <h2>Full Rate</h2>
                     <h3><?php if(isset($user_info->rate)) {echo $user_info->rate;} else{ echo "0";} ?></h3>
                   </div>
                 </div>
 
             <div class="col-md-4 col-sm-2 box0">
-              <div class="box1">
+              <div class="modern-box1">
                 <h2>Review Count</h2>
-                <h3><?php if(isset($doctor_review)) {echo round($doctor_review[0]->rev_count);} else{ echo "0";} ?></h3>
+                <h3><?php if(isset($doctor_review)) {echo round((float)($doctor_review[0]->rev_count ?? 0));} else{ echo "0";} ?></h3>
               </div>
           </div>
 

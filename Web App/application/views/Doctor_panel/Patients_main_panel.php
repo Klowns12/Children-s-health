@@ -13,7 +13,7 @@
                 </a>
               </div>
           <!--logo start-->
-            <a href="" class="logo"><b>Baby Health Care</b></a>
+            <a href="" class="logo"><b>สุขภาพหนูน้อย</b></a>
             <div class="nav notify-row" id="top_menu">
               <?php if(isset($notification)): ?>
                 <!--  notification start -->
@@ -187,7 +187,7 @@
       <!--footer start-->
       <footer class="row site-footer">
           <div class="text-center">
-              2016 - Baby Health Care
+              2016 - สุขภาพหนูน้อย
               <a href="#" class="go-top">
                   <i class="fa fa-angle-up"></i>
               </a>

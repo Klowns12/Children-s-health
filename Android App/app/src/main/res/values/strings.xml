@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">My Baby Helath Care</string>
 
-    <string name="title_activity_main">My Baby Health Care</string>
+    <string name="title_activity_main">My สุขภาพหนูน้อย</string>
 
     <string name="email">Email</string>
     <string name="password">Password</string>

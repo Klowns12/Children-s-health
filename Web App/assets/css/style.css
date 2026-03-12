@@ -2249,3 +2249,104 @@ label {
 .site-min-height {
     min-height: 900px;
 }
+/* Modern Panel */
+.modern-panel {
+text-align: center;
+background: #ffffff;
+color: #797979;
+border-radius: 12px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+transition: all 0.3s ease;
+margin-bottom: 25px;
+overflow: hidden;
+position: relative;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.modern-panel:hover {
+transform: translateY(-5px);
+box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.modern-panel p {
+margin-top: 5px;
+font-weight: 700;
+font-size: 16px;
+color: #444;
+}
+
+.modern-panel .modern-header {
+background: linear-gradient(135deg, #fdfdfd 0%, #f4f6f8 100%);
+padding: 12px 15px;
+margin-bottom: 20px;
+border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.modern-panel .modern-header h5 {
+font-weight: 600;
+color: #555;
+margin: 0;
+font-size: 15px;
+text-transform: uppercase;
+letter-spacing: 0.5px;
+}
+
+.modern-panel i {
+color: #fff;
+background: linear-gradient(135deg, #68dff0 0%, #43b1a9 100%);
+width: 50px;
+height: 50px;
+line-height: 50px;
+border-radius: 50%;
+font-size: 22px;
+box-shadow: 0 5px 15px rgba(104, 223, 240, 0.4);
+}
+
+/* Specific to reviews */
+.modern-panel .fa-star, 
+.modern-panel .fa-star-half-o, 
+.modern-panel .fa-star-o {
+background: none;
+color: #ffd700;
+box-shadow: none;
+width: auto;
+height: auto;
+line-height: inherit;
+font-size: 24px;
+text-shadow: 0 2px 5px rgba(255, 215, 0, 0.3);
+}
+
+.modern-row-rating {
+    padding-bottom: 15px;
+}
+
+.box0 .modern-box1 {
+background: #ffffff;
+padding: 20px;
+text-align: center;
+border-radius: 12px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.box0 .modern-box1:hover {
+transform: translateY(-5px);
+box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.box0 .modern-box1 h2 {
+margin-top: 0;
+font-size: 16px;
+color: #989898;
+text-transform: uppercase;
+font-weight: 600;
+letter-spacing: 1px;
+}
+
+.box0 .modern-box1 h3 {
+font-size: 32px;
+font-weight: 700;
+color: #444;
+margin-bottom: 0;
+}

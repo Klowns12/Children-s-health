@@ -54,7 +54,7 @@
                        <div class="fa fa-bars tooltips" data-placement="right" data-original-title="Toggle Navigation"></div>
                    </div>
                  <!--logo start-->
-                 <a href="index.html" class="logo" id="oopp"><b>Baby Health Care</b></a>
+                 <a href="index.html" class="logo" id="oopp"><b>สุขภาพหนูน้อย</b></a>
                  <!--logo end-->
                  <div class="nav notify-row" id="top_menu">
                    <?php if(isset($notification)): ?>
@@ -244,7 +244,7 @@
       <?php endif; ?>
 
       <script src="<?php echo base_url('assets/js/doctor_dashboard/patients_main_panel/google_chart.js') ?>"></script>
-      <script src="<?php echo base_url('node_modules/socket.io/node_modules/socket.io-client/socket.io.js');?>"></script>
+      <script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
 
 
      <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->

@@ -12,6 +12,7 @@ require (XCRUD_PATH . '/xcrud_db.php'); // database class
 mb_internal_encoding(Xcrud_config::$mbencoding); // sets multibyte encoding globaly
 date_default_timezone_set(@date_default_timezone_get()); // xcrud code not depends on timezone, but this can fix some warnings
 
+#[\AllowDynamicProperties]
 class Xcrud
 {
     private $demo_mode = false;

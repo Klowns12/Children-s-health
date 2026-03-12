@@ -39,7 +39,7 @@ class Xcrud_db
     }
     private function __construct($dbuser, $dbpass, $dbname, $dbhost, $dbencoding)
     {
-        $this->magic_quotes = get_magic_quotes_runtime();
+        $this->magic_quotes = false; // get_magic_quotes_runtime() removed in PHP 8.0
         if (strpos($dbhost, ':') !== false)
         {
             list($host, $port) = explode(':', $dbhost, 2);

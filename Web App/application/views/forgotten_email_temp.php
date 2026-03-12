@@ -5,7 +5,7 @@
 	</head>
 	<body>
 		<p>
-			We received an account recovery request on Baby Health Care for <?php echo $identity ?>.<br>
+			We received an account recovery request on สุขภาพหนูน้อย for <?php echo $identity ?>.<br>
 			If you initiated this request, click this link to reset your password : <br>
       <?php echo anchor('auth/reset_password/'. $forgotten_password_code,"Rest password","Rest password") ?>.<br>
 			As a reminder, you can use any of the following credentials to log in to your account: Email and Password (<?php echo $identity ?>)<br>
